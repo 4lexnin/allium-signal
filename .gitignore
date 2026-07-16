@@ -1,0 +1,19 @@
+.vercel
+
+# Secrets — never commit
+.mcp.json
+.streamlit/secrets.toml
+.env
+.env.*
+ASDF_WEBFLOW_TOKEN
+.ghost-mcp.sh
+.DS_Store
+
+# Feedback loop — local secrets, cache, generated state
+analytics/feedback/.secrets.json
+analytics/feedback/cache/
+analytics/feedback/state.json
+analytics/feedback/__pycache__/
+dashboard.html
+analytics/feedback/.linkedin_token.json
+analytics/feedback/imports/
